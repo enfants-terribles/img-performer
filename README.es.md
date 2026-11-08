@@ -62,8 +62,12 @@ Desde el **2 de agosto de 2026** se aplica el artículo 50 del Reglamento de IA 
 
 - **Conversión a AVIF**, normalmente más ligera que WebP
 - **Convertidor masivo** para toda la biblioteca de medios
-- **Generador de textos alternativos con IA** (WCAG 2.1 AA) con tu propia clave API: Mistral, Claude, OpenAI o cualquier endpoint compatible con OpenAI, también autoalojado
+- **Generador de textos alternativos con IA** (WCAG 2.1 AA) con tu propia clave API: Mistral, Claude, OpenAI, cualquier endpoint compatible con OpenAI (también autoalojado) o el conector de IA de WordPress a partir de WordPress 7.0
 - Nota opcional en el texto alternativo de las imágenes clasificadas como generadas por IA
+- **Etiqueta personalizada:** sube tu propia imagen como insignia de IA, también en la `og:image`
+- **Exportación de la etiqueta:** imagen con la etiqueta de IA incrustada para usarla fuera de WordPress, individual o en ZIP
+- **Social Publisher:** con [Social Publisher](https://wordpress.org/plugins/social-publisher/) 1.12.0 o posterior, instalado y con licencia, una imagen marcada como IA se publica en LinkedIn con la etiqueta incrustada, porque las plataformas eliminan los metadatos al subir
+- **WP-CLI** para conversión, textos alternativos y análisis de etiquetas
 
 ## Capturas de pantalla
 

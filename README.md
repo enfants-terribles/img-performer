@@ -62,8 +62,12 @@ Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act). Wo
 
 - **AVIF-Konvertierung**, meist kleiner als WebP
 - **Bulk-Konvertierung** der gesamten Mediathek
-- **KI-Alt-Text-Generator** (WCAG 2.1 AA) mit Ihrem eigenen API-Schlüssel: Mistral, Claude, OpenAI oder jeder OpenAI-kompatible Endpunkt, auch selbst gehostet
+- **KI-Alt-Text-Generator** (WCAG 2.1 AA) mit Ihrem eigenen API-Schlüssel: Mistral, Claude, OpenAI, jeder OpenAI-kompatible Endpunkt (auch selbst gehostet) oder der WordPress-KI-Connector ab WordPress 7.0
 - Optionaler Hinweis im Alt-Text von Bildern, die als KI-generiert eingestuft sind
+- **Eigenes Label:** ein eigenes Bild als KI-Badge hochladen, auch im `og:image`
+- **Label-Export:** Bild mit eingebrannter KI-Kennzeichnung für die Nutzung außerhalb von WordPress, einzeln oder als ZIP
+- **Social Publisher:** Mit installiertem und lizenziertem [Social Publisher](https://wordpress.org/plugins/social-publisher/) ab 1.12.0 geht ein KI-gekennzeichnetes Bild mit eingebranntem Label zu LinkedIn, weil Plattformen Metadaten beim Upload entfernen
+- **WP-CLI** für Konvertierung, Alt-Texte und Label-Scan
 
 ## Screenshots
 

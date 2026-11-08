@@ -61,8 +61,12 @@ Since **2 August 2026**, Article 50 of the EU AI Act applies. WordPress strips e
 
 - **AVIF conversion**, usually smaller than WebP
 - **Bulk converter** for your whole media library
-- **AI alt text generator** (WCAG 2.1 AA) with your own API key: Mistral, Claude, OpenAI or any OpenAI-compatible endpoint, including self-hosted
+- **AI alt text generator** (WCAG 2.1 AA) with your own API key: Mistral, Claude, OpenAI, any OpenAI-compatible endpoint (including self-hosted) or the WordPress AI connector from WordPress 7.0
 - Optional disclosure note in the alt text of AI-classified images
+- **Custom label:** upload your own image as the AI badge, also used in the `og:image`
+- **Label export:** image with the AI label burned in for use outside WordPress, single or as a ZIP
+- **Social Publisher:** with [Social Publisher](https://wordpress.org/plugins/social-publisher/) 1.12.0 or later installed and licensed, an AI-labelled image goes to LinkedIn with the label burned in, because platforms strip metadata on upload
+- **WP-CLI** for conversion, alt texts and label scan
 
 ## Screenshots
 
