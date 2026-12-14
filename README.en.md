@@ -24,8 +24,10 @@
 <p align="center">
   <a href="https://wordpress.org/plugins/enfants-img-performer/"><strong>Download</strong></a> ·
   <a href="https://img-performer.enfants.de/">Website</a> ·
-  <a href="https://img-performer.enfants.de/#pricing">Pricing</a> ·
-  <a href="https://wordpress.org/plugins/enfants-img-performer/#developers">Changelog</a> ·
+  <a href="https://img-performer.enfants.de/en/features">Features</a> ·
+  <a href="https://img-performer.enfants.de/en/compliance">Compliance</a> ·
+  <a href="https://img-performer.enfants.de/en/#pricing">Pricing</a> ·
+  <a href="https://img-performer.enfants.de/en/developers#release-historie">Changelog</a> ·
   <a href="https://wordpress.org/support/plugin/enfants-img-performer/">Support</a>
 </p>
 
@@ -35,7 +37,7 @@
 
 Many image optimizers upload your files to a third-party service and meter you by month. **IMG Performer converts locally** with PHP's GD library. Your images never leave your server for conversion or AI-image labeling.
 
-Since **2 August 2026**, Article 50 of the EU AI Act applies. WordPress strips embedded provenance metadata when it generates thumbnails, so labeling AI images needs its own handling. The plugin does that on upload.
+Since **2 August 2026**, Article 50 of the EU AI Act applies; the transitional period for older systems ended on 2 December 2026. Which obligation falls on whom (provider or deployer) differs within the article. This is not legal advice. WordPress strips embedded provenance metadata when it generates thumbnails, so labeling AI images needs its own handling. The plugin does that on upload.
 
 ## Features
 
@@ -55,6 +57,8 @@ Since **2 August 2026**, Article 50 of the EU AI Act applies. WordPress strips e
 - Shows a visible **"AI-generated" badge** in the frontend, toggleable
 - Correct the automatic classification in one click in the Media Library
 - "AI Labeling" and alt-text status columns plus a "Needs review" filter
+- Recognizes Adobe Content Credentials (reference to the cloud manifest in the file) and classifies such images as "AI-modified"
+- **Decorative images:** "Decorative" checkbox in the media dialog (output with empty `alt=""`), alt-text filter "Missing · Present · Decorative" and bulk actions in the Media Library
 - Generates a 1200×630 `og:image` with the label for AI-labeled featured images
 
 ### PRO
@@ -62,6 +66,8 @@ Since **2 August 2026**, Article 50 of the EU AI Act applies. WordPress strips e
 - **AVIF conversion**, usually smaller than WebP
 - **Bulk converter** for your whole media library
 - **AI alt text generator** (WCAG 2.1 AA) with your own API key: Mistral, Claude, OpenAI, any OpenAI-compatible endpoint (including self-hosted) or the WordPress AI connector from WordPress 7.0
+- **Rule check** for generated alt texts (ten rules, e.g. filler phrases, file names, too long or too short): flagged texts are marked and can be filtered
+- Automatic detection of decorative images on new uploads
 - Optional disclosure note in the alt text of AI-classified images
 - **Custom label:** upload your own image as the AI badge, also used in the `og:image`
 - **Label export:** image with the AI label burned in for use outside WordPress, single or as a ZIP
@@ -112,7 +118,7 @@ Since **2 August 2026**, Article 50 of the EU AI Act applies. WordPress strips e
 
 Conversion and AI-image labeling run entirely on your server. The free plugin needs no API key and sends no image data or personal data to external services. The only optional external connection is the opt-in CO₂ statistic, which sends only the total bytes saved and a random, anonymous site ID – no domain, no IP address.
 
-The AI alt text feature in PRO works differently: the image goes to the AI provider whose API key you enter. A data processing agreement with that provider is required. We recommend Mistral (EU company, EU servers).
+The AI alt text feature in PRO works differently: the image goes to the AI provider whose API key you enter. A data processing agreement with that provider is required. Mistral is a provider based in France; please check server location and DPA in the provider's trust center.
 
 ## Source and license
 

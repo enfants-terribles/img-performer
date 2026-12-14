@@ -25,8 +25,10 @@
 <p align="center">
   <a href="https://wordpress.org/plugins/enfants-img-performer/"><strong>Télécharger</strong></a> ·
   <a href="https://img-performer.enfants.de/fr/">Site web</a> ·
+  <a href="https://img-performer.enfants.de/fr/fonctionnalites">Fonctions</a> ·
+  <a href="https://img-performer.enfants.de/fr/conformite">Conformité</a> ·
   <a href="https://img-performer.enfants.de/fr/#pricing">Tarifs</a> ·
-  <a href="https://wordpress.org/plugins/enfants-img-performer/#developers">Journal des modifications</a> ·
+  <a href="https://img-performer.enfants.de/fr/developpeurs#release-historie">Journal des modifications</a> ·
   <a href="https://wordpress.org/support/plugin/enfants-img-performer/">Support</a>
 </p>
 
@@ -36,7 +38,7 @@
 
 La plupart des optimiseurs envoient vos fichiers à un service tiers et vous limitent par mois. **IMG Performer convertit en local** avec la bibliothèque PHP GD. Pour la conversion et l'étiquetage des images générées par IA, vos images ne quittent pas votre serveur.
 
-Depuis le **2 août 2026**, l'article 50 du règlement européen sur l'IA (EU AI Act) s'applique. WordPress supprime les informations de provenance intégrées lorsqu'il génère les miniatures. L'étiquetage des images IA nécessite donc une solution dédiée, que le plugin applique dès la mise en ligne.
+Depuis le **2 août 2026**, l'article 50 du règlement européen sur l'IA (EU AI Act) s'applique ; la période transitoire pour les systèmes plus anciens a pris fin le 2 décembre 2026. Les obligations diffèrent selon qu'on est fournisseur ou déployeur ; ceci n'est pas un conseil juridique. WordPress supprime les informations de provenance intégrées lorsqu'il génère les miniatures. L'étiquetage des images IA nécessite donc une solution dédiée, que le plugin applique dès la mise en ligne.
 
 ## Fonctions
 
@@ -56,6 +58,8 @@ Depuis le **2 août 2026**, l'article 50 du règlement européen sur l'IA (EU AI
 - Affiche un **badge « Généré par IA »** visible dans le frontend, désactivable
 - Correction de la classification automatique en un clic dans la médiathèque
 - Colonnes de statut pour l'étiquetage IA et le texte alternatif, plus un filtre pour les images non vérifiées
+- Reconnaît les Adobe Content Credentials (référence au manifeste dans le cloud) et classe ces images comme « modifiées par IA »
+- **Images décoratives :** case « Décorative » dans la boîte de dialogue des médias (sortie avec `alt=""` vide), filtre de texte alternatif « Manquant · Présent · Décoratif » et actions groupées dans la médiathèque
 - Génère pour les images mises en avant étiquetées une image `og:image` (1200×630) portant l'étiquette
 
 ### PRO
@@ -63,6 +67,8 @@ Depuis le **2 août 2026**, l'article 50 du règlement européen sur l'IA (EU AI
 - **Conversion AVIF**, en général plus légère que le WebP
 - **Convertisseur en masse** pour toute la médiathèque
 - **Générateur de textes alternatifs par IA** (WCAG 2.1 AA) avec votre propre clé API : Mistral, Claude, OpenAI, tout point de terminaison compatible OpenAI (y compris auto-hébergé) ou le connecteur IA de WordPress à partir de WordPress 7.0
+- **Contrôle de règles** des textes alternatifs générés (dix règles, p. ex. formules creuses, noms de fichier, trop long ou trop court) : les textes signalés sont marqués et filtrables
+- Détection automatique des images décoratives lors des nouveaux envois
 - Mention facultative dans le texte alternatif des images classées comme générées par IA
 - **Label personnalisé :** importez votre propre image comme badge IA, également utilisée dans l’`og:image`
 - **Export du label :** image avec le label IA intégré pour une utilisation en dehors de WordPress, à l’unité ou en ZIP
@@ -113,7 +119,7 @@ Depuis le **2 août 2026**, l'article 50 du règlement européen sur l'IA (EU AI
 
 La conversion et l'étiquetage des images IA s'exécutent entièrement sur votre serveur. La version gratuite n'a besoin d'aucune clé API et n'envoie ni données d'image ni données personnelles à des services externes. La seule connexion externe facultative est la statistique de CO₂ sur opt-in. Elle transmet uniquement le total d'octets économisés et un identifiant de site aléatoire et anonyme, sans domaine ni adresse IP.
 
-Le texte alternatif IA de la version PRO fonctionne différemment : l'image est envoyée au fournisseur IA dont vous saisissez la clé API. Un contrat de sous-traitance (DPA) avec ce fournisseur est nécessaire. Nous recommandons Mistral (entreprise européenne, serveurs européens).
+Le texte alternatif IA de la version PRO fonctionne différemment : l'image est envoyée au fournisseur IA dont vous saisissez la clé API. Un contrat de sous-traitance (DPA) avec ce fournisseur est nécessaire. Mistral est un fournisseur établi en France ; vérifiez l’emplacement des serveurs et le DPA dans le centre de confiance du fournisseur.
 
 ## Code source et licence
 

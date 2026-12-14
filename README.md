@@ -25,8 +25,10 @@
 <p align="center">
   <a href="https://wordpress.org/plugins/enfants-img-performer/"><strong>Download</strong></a> ·
   <a href="https://img-performer.enfants.de/">Website</a> ·
+  <a href="https://img-performer.enfants.de/features">Funktionen</a> ·
+  <a href="https://img-performer.enfants.de/compliance">Compliance</a> ·
   <a href="https://img-performer.enfants.de/#pricing">Preise</a> ·
-  <a href="https://wordpress.org/plugins/enfants-img-performer/#developers">Changelog</a> ·
+  <a href="https://img-performer.enfants.de/entwickler#release-historie">Changelog</a> ·
   <a href="https://wordpress.org/support/plugin/enfants-img-performer/">Support</a>
 </p>
 
@@ -36,7 +38,7 @@
 
 Viele Bildoptimierer laden Ihre Dateien zu einem Drittanbieter hoch und begrenzen Sie pro Monat. **IMG Performer konvertiert lokal** mit der PHP-Bibliothek GD. Für die Konvertierung und die Kennzeichnung KI-generierter Bilder verlassen Ihre Bilder Ihren Server nicht – das ist für Websites in Deutschland, Österreich und der Schweiz ein klarer Vorteil bei der DSGVO.
 
-Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act). WordPress entfernt beim Erzeugen der Vorschaubilder eingebettete Herkunftsangaben. Für die Kennzeichnung KI-generierter Bilder braucht es deshalb eine eigene Lösung. Das Plugin übernimmt das direkt beim Upload.
+Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act); die Übergangsfrist für ältere Systeme ist am 2. Dezember 2026 abgelaufen. Wen welche Pflicht trifft (Anbieter oder Betreiber), regelt der Artikel unterschiedlich – das ist keine Rechtsberatung. WordPress entfernt beim Erzeugen der Vorschaubilder eingebettete Herkunftsangaben. Für die Kennzeichnung KI-generierter Bilder braucht es deshalb eine eigene Lösung. Das Plugin übernimmt das direkt beim Upload.
 
 ## Funktionen
 
@@ -56,6 +58,8 @@ Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act). Wo
 - Zeigt im Frontend ein sichtbares **Badge „KI-generiert"** an, abschaltbar
 - Automatische Einstufung in der Mediathek mit einem Klick korrigieren
 - Statusspalten für KI-Kennzeichnung und Alt-Text sowie ein Filter für noch ungeprüfte Bilder
+- Erkennt Adobe Content Credentials (Verweis auf das Cloud-Manifest in der Datei) und stuft solche Bilder als „KI-bearbeitet“ ein
+- **Dekorative Bilder:** Checkbox „Dekorativ“ im Mediathek-Dialog (Ausgabe mit leerem `alt=""`), Alt-Text-Filter „Fehlt · Vorhanden · Dekorativ“ und Mehrfachaktionen in der Mediathek
 - Erzeugt für KI-gekennzeichnete Beitragsbilder ein `og:image` (1200×630) mit Kennzeichnung
 
 ### PRO
@@ -63,6 +67,8 @@ Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act). Wo
 - **AVIF-Konvertierung**, meist kleiner als WebP
 - **Bulk-Konvertierung** der gesamten Mediathek
 - **KI-Alt-Text-Generator** (WCAG 2.1 AA) mit Ihrem eigenen API-Schlüssel: Mistral, Claude, OpenAI, jeder OpenAI-kompatible Endpunkt (auch selbst gehostet) oder der WordPress-KI-Connector ab WordPress 7.0
+- **Regelprüfung** für erzeugte Alt-Texte (zehn Regeln, z. B. Floskeln, Dateinamen, zu lang oder zu kurz): auffällige Texte werden markiert und lassen sich filtern
+- Automatische Erkennung dekorativer Bilder bei neuen Uploads
 - Optionaler Hinweis im Alt-Text von Bildern, die als KI-generiert eingestuft sind
 - **Eigenes Label:** ein eigenes Bild als KI-Badge hochladen, auch im `og:image`
 - **Label-Export:** Bild mit eingebrannter KI-Kennzeichnung für die Nutzung außerhalb von WordPress, einzeln oder als ZIP
@@ -113,14 +119,7 @@ Seit dem **2. August 2026** gilt Artikel 50 der EU-KI-Verordnung (EU AI Act). Wo
 
 Konvertierung und Kennzeichnung KI-generierter Bilder laufen vollständig auf Ihrem Server. Die kostenlose Version braucht keinen API-Schlüssel und sendet weder Bilddaten noch personenbezogene Daten an externe Dienste. Die einzige optionale externe Verbindung ist die CO₂-Statistik per Opt-in. Sie übermittelt nur die insgesamt gesparten Bytes und eine zufällige, anonyme Site-ID – keine Domain, keine IP-Adresse.
 
-Der KI-Alt-Text in PRO funktioniert anders: Das Bild geht an den KI-Anbieter, dessen API-Schlüssel Sie eintragen. Dafür brauchen Sie einen Auftragsverarbeitungsvertrag (AVV) mit diesem Anbieter. Wir empfehlen Mistral (EU-Unternehmen, EU-Server).
-
-## Hinweise für Österreich und die Schweiz
-
-- **Österreich:** Das Barrierefreiheitsgesetz (BaFG) setzt seit dem 28. Juni 2025 dieselbe EU-Richtlinie (European Accessibility Act) um wie das deutsche BFSG. Die Anforderungen an barrierefreie Alt-Texte sind inhaltlich nahezu identisch. Der KI-Alt-Text in PRO erzeugt WCAG-2.1-AA-Texte.
-- **Schweiz:** Die Schweiz ist kein EU-Mitglied, doch der EU AI Act gilt nach dem Marktortprinzip auch für Websites, die Nutzer:innen in der EU erreichen. Beim Datenschutz zählt das revidierte Schweizer Datenschutzgesetz (nDSG, seit 1. September 2023). Die lokale Verarbeitung auf dem eigenen Server bedeutet in beiden Rechtsordnungen: keine Übermittlung von Bilddaten an Dritte. Eine Teilrevision des Behindertengleichstellungsgesetzes (BehiG) zur digitalen Barrierefreiheit war zuletzt noch im Gesetzgebungsverfahren; prüfen Sie den aktuellen Stand.
-
-Dieser Abschnitt ist keine Rechtsberatung.
+Der KI-Alt-Text in PRO funktioniert anders: Das Bild geht an den KI-Anbieter, dessen API-Schlüssel Sie eintragen. Dafür brauchen Sie einen Auftragsverarbeitungsvertrag (AVV) mit diesem Anbieter. Mistral ist ein Anbieter mit Sitz in Frankreich; Serverstandort und AVV bitte im Trust-Center des Anbieters prüfen.
 
 ## Quellcode und Lizenz
 
